@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Sales Excellence Challenge – Arthrex EMEA Sales Meeting 2027</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <img id="logoImg" src="assets/logo.png" alt="Arthrex" onerror="this.remove()">
+      <span class="wordmark" id="logoText">ARTHREX</span>
+      <span class="brand-sub">Sales Excellence Challenge</span>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn" data-action="home" title="Opening screen">⌂ Home</button>
+      <button class="icon-btn" data-action="toggle-sound" id="soundBtn" title="Sound on/off">🔊 Sound</button>
+      <button class="icon-btn" data-action="fullscreen" title="Fullscreen (F)">⛶ Fullscreen</button>
+      <button class="icon-btn" data-action="open-settings" title="Moderator settings">⚙ Settings</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="screen" id="screen-intro">
+      <div class="intro-bg"><i></i><i></i><i></i></div>
+      <div class="intro-wheel" id="introWheel"></div>
+      <div class="intro-copy">
+        <div class="eyebrow">Arthrex EMEA Sales Meeting 2027 · The Arthrex Difference Booth</div>
+        <h1>Sales Excellence<br><span>Challenge</span></h1>
+        <p>Spin the wheel. Take on the challenge. Prove your sales excellence.</p>
+        <div class="intro-actions">
+          <button class="btn btn-primary btn-xl" data-action="start">Start the Challenge</button>
+          <button class="btn btn-ghost btn-xl" data-action="open-players">Set up participants</button>
+        </div>
+        <small class="demo-note">Prototype · all challenge content is demonstration content</small>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-wheel">
+      <div class="stage">
+        <div class="wheel-zone">
+          <div class="wheel-wrap" id="wheelWrap">
+            <div class="pointer" id="pointer"></div>
+            <div class="wheel-frame">
+              <canvas id="wheel" aria-label="Category wheel"></canvas>
+            </div>
+            <button class="hub" id="hub" data-action="spin" aria-label="Spin">SPIN</button>
+          </div>
+          <div class="wheel-controls">
+            <div class="now-playing" id="nowPlaying"></div>
+            <button class="btn btn-primary btn-spin" id="spinBtn" data-action="spin">SPIN THE WHEEL</button>
+          </div>
+          <div class="result-banner" id="resultBanner"></div>
+        </div>
+        <aside class="scoreboard" id="scoreboardWheel"></aside>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-card">
+      <div class="stage">
+        <div class="card-zone" id="cardZone"></div>
+        <aside class="scoreboard" id="scoreboardCard"></aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="settings" class="settings" hidden></div>
+  <div id="toast" class="toast"></div>
+  <canvas id="confetti"></canvas>
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
